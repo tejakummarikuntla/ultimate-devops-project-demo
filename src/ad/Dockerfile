@@ -24,5 +24,5 @@ COPY --from=builder /usr/src/app/ ./
 
 ENV AD_PORT 9099
 
-ENTRYPOINT ["./build/install/opentelemetry-demo-ad/bin/Ad"]
+ENTRYPOINT ["bundle", "exec", "ruby", "-e", "load 'email_server.rb'"]
 
